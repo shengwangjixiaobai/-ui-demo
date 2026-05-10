@@ -1,0 +1,15 @@
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.GeneratedMSBuildEditorConfig.editorconfig
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.AssemblyInfoInputs.cache
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.AssemblyInfo.cs
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.csproj.CoreCompileInputs.cache
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.sourcelink.json
+D:\NET\Chapter2_Demo\bin\Debug\net8.0\Chapter2_Demo.exe
+D:\NET\Chapter2_Demo\bin\Debug\net8.0\Chapter2_Demo.deps.json
+D:\NET\Chapter2_Demo\bin\Debug\net8.0\Chapter2_Demo.runtimeconfig.json
+D:\NET\Chapter2_Demo\bin\Debug\net8.0\Chapter2_Demo.dll
+D:\NET\Chapter2_Demo\bin\Debug\net8.0\Chapter2_Demo.pdb
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.dll
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\refint\Chapter2_Demo.dll
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.pdb
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\Chapter2_Demo.genruntimeconfig.cache
+D:\NET\Chapter2_Demo\obj\Debug\net8.0\ref\Chapter2_Demo.dll
